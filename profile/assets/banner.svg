@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="ITS Ibérica — Procesos, máquinas y sistemas. Un único interlocutor técnico.">
+<title>ITS Ibérica — Procesos, máquinas y sistemas</title>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0e12"/><stop offset=".6" stop-color="#171a21"/><stop offset="1" stop-color="#241a10"/></linearGradient>
+ <linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+ <radialGradient id="g1" cx=".9" cy=".1" r=".6"><stop offset="0" stop-color="#f97316" stop-opacity=".30"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern>
+ <clipPath id="card"><rect width="1280" height="320" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+ <rect width="1280" height="320" fill="url(#bg)"/><rect width="1280" height="320" fill="url(#grid)"/><rect width="1280" height="320" fill="url(#g1)"/>
+ <rect x="0" y="314" width="1280" height="6" fill="url(#acc)"/>
+ <rect x="-300" y="314" width="300" height="6" fill="#fff" opacity=".5"><animate attributeName="x" values="-300;1280" dur="6s" repeatCount="indefinite"/></rect>
+
+ <!-- engranajes -->
+ <g fill="#fb923c" opacity=".92">
+   <g><animateTransform attributeName="transform" type="rotate" from="0 1010 150" to="360 1010 150" dur="24s" repeatCount="indefinite"/><polygon points="1102.0,150.0 1101.2,162.0 1081.5,169.2 1078.4,178.3 1089.7,196.0 1083.0,206.0 1062.3,202.3 1055.0,208.7 1056.0,229.7 1045.2,235.0 1029.2,221.5 1019.7,223.4 1010.0,242.0 998.0,241.2 990.8,221.5 981.7,218.4 964.0,229.7 954.0,223.0 957.7,202.3 951.3,195.0 930.3,196.0 925.0,185.2 938.5,169.2 936.6,159.7 918.0,150.0 918.8,138.0 938.5,130.8 941.6,121.7 930.3,104.0 937.0,94.0 957.7,97.7 965.0,91.3 964.0,70.3 974.8,65.0 990.8,78.5 1000.3,76.6 1010.0,58.0 1022.0,58.8 1029.2,78.5 1038.3,81.6 1056.0,70.3 1066.0,77.0 1062.3,97.7 1068.7,105.0 1089.7,104.0 1095.0,114.8 1081.5,130.8 1083.4,140.3"/><circle cx="1010" cy="150" r="30" fill="#0f1115"/></g>
+ </g>
+ <g fill="#fbbf24" opacity=".92">
+   <g><animateTransform attributeName="transform" type="rotate" from="30 1148 236" to="-330 1148 236" dur="16s" repeatCount="indefinite"/><polygon points="1204.0,236.0 1202.9,246.9 1188.7,252.8 1184.6,260.4 1187.6,275.6 1179.1,282.6 1164.8,276.7 1156.6,279.2 1148.0,292.0 1137.1,290.9 1131.2,276.7 1123.6,272.6 1108.4,275.6 1101.4,267.1 1107.3,252.8 1104.8,244.6 1092.0,236.0 1093.1,225.1 1107.3,219.2 1111.4,211.6 1108.4,196.4 1116.9,189.4 1131.2,195.3 1139.4,192.8 1148.0,180.0 1158.9,181.1 1164.8,195.3 1172.4,199.4 1187.6,196.4 1194.6,204.9 1188.7,219.2 1191.2,227.4"/><circle cx="1148" cy="236" r="18" fill="#0f1115"/></g>
+ </g>
+ <g fill="#64748b" opacity=".85">
+   <g><animateTransform attributeName="transform" type="rotate" from="0 1160 76" to="360 1160 76" dur="12s" repeatCount="indefinite"/><polygon points="1198.0,76.0 1196.7,85.8 1186.0,91.0 1181.2,97.2 1179.0,108.9 1169.8,112.7 1160.0,106.0 1152.2,105.0 1141.0,108.9 1133.1,102.9 1134.0,91.0 1131.0,83.8 1122.0,76.0 1123.3,66.2 1134.0,61.0 1138.8,54.8 1141.0,43.1 1150.2,39.3 1160.0,46.0 1167.8,47.0 1179.0,43.1 1186.9,49.1 1186.0,61.0 1189.0,68.2"/><circle cx="1160" cy="76" r="12" fill="#0f1115"/></g>
+ </g>
+
+ <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#94a3b8"><text x="64" y="62" letter-spacing="3">VIGO · ESPAÑA Y EUROPA</text></g>
+ <text x="62" y="148" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="-1">ITS <tspan fill="url(#acc)">Ibérica</tspan></text>
+ <text x="62" y="206" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="600" fill="#e2e8f0">Procesos, máquinas y sistemas.</text>
+ <text x="62" y="244" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="600" fill="#e2e8f0">Un único interlocutor técnico.</text>
+ <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700">
+   <rect x="62" y="266" width="176" height="30" rx="15" fill="#fbbf24"/><text x="150" y="286" text-anchor="middle" fill="#000">Mecanizado industrial</text>
+   <rect x="250" y="266" width="132" height="30" rx="15" fill="#f97316"/><text x="316" y="286" text-anchor="middle" fill="#000">Maquinaria CNC</text>
+   <rect x="394" y="266" width="176" height="30" rx="15" fill="#475569"/><text x="482" y="286" text-anchor="middle" fill="#fff">Servicios informáticos</text>
+ </g>
+</g>
+</svg>
